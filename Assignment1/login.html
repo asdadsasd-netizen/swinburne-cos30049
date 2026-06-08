@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+    <header>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="author" content="Le Duc Tri">
+        <title>Registration</title>
+        <link rel="stylesheet" type="text/css" href="styles/style.css" />
+        <script src="registration.js"></script>
+    </header>
+    <body>
+      <header>
+        <nav>
+            <label class="logo" onclick="window.location.href='home.html'">KFCrypto</label>
+            <ul> 
+                <li><a href="buy.html" >Buy Crypto</a></li>
+                <li><a href="market.html" >Market</a></li>
+                <li><a href="history.html" >History</a></li>
+                <li><a href="home.html" >Home</a></li>
+                <li><a href="login.html" >Sign in</a></li>
+                <li>
+                  <form action="search.php" method="get" style="display:inline-block;">
+                      <input type="text" name="query" placeholder="Search..." required>
+                      <button type="submit">Search</button>
+                  </form>
+              </li>
+            </ul>
+        </nav>
+        <div class="login">
+          <p id ="titt"><h2>Login</h2></p>
+          <form action="login.php" method="POST">
+            <div>
+              <label for="username">Username:</label>
+              <input type="text" id="usernamelog" placeholder="Enter your username" name="username" required><br><br>
+            </div>
+      
+            <div>
+              <label for="password">Password:</label>
+              <input type="password" id="passwordlog" placeholder="Enter your password" name="password" required><br><br>
+            </div>
+            <div>
+              <button type="submit">Submit</button>
+            </div>
+          </form>
+         <li><a href="home.html" >Register here</a></li> 
+        </div>
+          <div class="footer">
+              <div class="footer-column">
+                <h3>About Us</h3>
+                <br>
+                <a href="">About</a>
+                <a href="">Privacy</a>
+                <a href="">Terms</a>
+              </div>
+              
+              <div class="footer-column">
+                <h3>Community</h3>
+                <br>
+                <a href="">Discord</a>
+                <a href="">Facebook</a>
+                <a href="">X</a>
+              </div>
+              
+              <div class="footer-column">
+                <h3>Support</h3>
+                <br>
+                <a href="">24/7 Chat Support</a>
+                <a href="">Fees</a>
+                <a href="">Law Enforcement</a>
+              </div>
+            </div>
+      </body>
+      </html>
